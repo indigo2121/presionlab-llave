@@ -17,7 +17,7 @@ button,.b{cursor:pointer;background:#262626;text-align:center;text-decoration:no
 <div id="pu" hidden><small>Esta es la parte pública. Es la única que se copia en los programas:</small><div class="mono ok" id="pk"></div></div></section></main>
 <script type="module">
 import { nueva, publica, leerReto, codigo } from './llave.js';
-const PUBLICA = ''; // la parte pública de la llave: con ella se avisa si se escribió mal
+const PUBLICA = '_e7lq5HqbWNzkTLNcmUDYtIxwG0E-bHn43E56Lbs8zg'; // la parte pública de la llave: con ella se avisa si se escribió mal
 const $ = i => document.getElementById(i); let reto = null;
 function abrir(t) { reto = leerReto(t); $('prog').textContent = reto.programa; $('emp').textContent = reto.empresa || '(sin configurar)'; $('entrar').hidden = false; $('pegar').hidden = true; $('cod').textContent = ''; }
 function ver() { if (location.hash.length > 5) try { abrir(location.hash); } catch (e) { $('e2').textContent = 'Eso no es un QR de PRESIONLAB'; } }
